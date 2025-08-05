@@ -12,7 +12,7 @@ output_folder = r"C:\Users\srhju\Downloads\ESRITRAINING\GIS AUTOMATION TOOL\outp
 log_file = r"C:\Users\srhju\Downloads\ESRITRAINING\GIS AUTOMATION TOOL\conversion_log_shp.csv"
 
 #Step3: Connect to AGOL
-gis = GIS("https://srhsiddiqui.maps.arcgis.com","srhsiddiqui","Muaazansari@1984")
+gis = GIS("AGOL_URL","username","password")
 
 # Step3: List layers in GDB
 layers = fiona.listlayers(input_gdb)
